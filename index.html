@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <base href="./" />
+    <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIROVA - AI All-Rounder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              'mirova-bg-light': '#f0f2f5',
+              'mirova-bg-dark': '#0f0c29',
+              'mirova-card-light': 'rgba(255, 255, 255, 0.6)',
+              'mirova-card-dark': 'rgba(20, 16, 69, 0.6)',
+            },
+            boxShadow: {
+              'neon-purple': '0 0 5px rgba(168, 85, 247, 0.8), 0 0 10px rgba(168, 85, 247, 0.6)',
+              'neon-blue': '0 0 5px rgba(59, 130, 246, 0.8), 0 0 10px rgba(59, 130, 246, 0.6)',
+            },
+            animation: {
+              'splash-fade-out': 'fadeOut 0.5s ease-in-out forwards',
+              'logo-fade-in': 'fadeInScale 1s cubic-bezier(0.25, 1, 0.5, 1) forwards',
+              'text-fade-in': 'fadeIn 1s ease-in-out forwards',
+              'arrow-pulse': 'pulse 2.5s infinite ease-in-out',
+            },
+            keyframes: {
+              fadeOut: {
+                'from': { opacity: '1' },
+                'to': { opacity: '0', visibility: 'hidden' },
+              },
+              fadeInScale: {
+                'from': { opacity: '0', transform: 'scale(0.95)' },
+                'to': { opacity: '1', transform: 'scale(1)' },
+              },
+              fadeIn: {
+                'from': { opacity: '0' },
+                'to': { opacity: '1' },
+              },
+              pulse: {
+                '0%, 100%': { opacity: '0.6', transform: 'scale(1)' },
+                '50%': { opacity: '1', transform: 'scale(1.05)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <noscript>
+      <div style="background-color: #0f0c29; color: white; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif; padding: 20px; text-align: center;">
+        <h1 style="font-size: 2rem; margin-bottom: 1rem;">JavaScript Required</h1>
+        <p>This application, MIROVA, is built with React and requires JavaScript to be enabled in your browser to function.</p>
+        <p>Please enable JavaScript and refresh the page.</p>
+      </div>
+    </noscript>
+    <script type="module" src="./index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
